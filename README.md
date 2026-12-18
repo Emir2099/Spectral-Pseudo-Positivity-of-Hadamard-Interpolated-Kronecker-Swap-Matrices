@@ -17,6 +17,7 @@ Files
 3. 03_verify_schur_and_table1.py
    100- to 250-digit mpmath verification of Lemma 4.1 (exact 2x2 Schur tests),
    Table 1 (all 10 rows), and Theorem 1.7 (Eq. 7 across all three regimes).
+4. 04_verify_boundary_cases.py verifies the tie case of Theorem 1.7 and the examples of Remark 6.1, and compares the two 3x3 families at t = 1/3.
 
 Requirements & Reproduction
 ---------------------------
